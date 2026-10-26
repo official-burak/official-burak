@@ -17,6 +17,11 @@ By combining my deep background in high-stakes fields like Fintech, robotics, an
 </thead>
 <tbody>
 <tr>
+<td><a href="https://github.com/koajs/router">router</a></td>
+<td>Keep nested child prefixes when converting middleware boundaries.</td>
+<td><a href="https://github.com/koajs/router/pull/246">Merged</a></td>
+</tr>
+<tr>
 <td><a href="https://github.com/wevm/wagmi">wagmi</a></td>
 <td>Enable getTransaction query for blockNumber 0 (genesis).</td>
 <td><a href="https://github.com/wevm/wagmi/pull/5224">Merged</a></td>
