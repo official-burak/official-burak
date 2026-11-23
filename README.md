@@ -17,6 +17,11 @@ By combining my deep background in high-stakes fields like Fintech, robotics, an
 </thead>
 <tbody>
 <tr>
+<td><a href="https://github.com/n8n-io/n8n">n8n</a></td>
+<td>Keep boolean false groups when ignoring empty split fields.</td>
+<td><a href="https://github.com/n8n-io/n8n/pull/41589">Merged</a></td>
+</tr>
+<tr>
 <td><a href="https://github.com/nodejs/llhttp">llhttp</a></td>
 <td>Add HTTP_ALL_METHOD_COUNT for iterating method names.</td>
 <td><a href="https://github.com/nodejs/llhttp/pull/880">Merged</a></td>
